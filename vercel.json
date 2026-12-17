@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api/index.py": { "includeFiles": "mental_health_model.pkl" }
+  },
+  "rewrites": [
+    { "source": "/predict", "destination": "/api/index" }
+  ]
+}

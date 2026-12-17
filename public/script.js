@@ -4,7 +4,7 @@
    ========================================================== */
 
 // ---------- Config ----------
-const API_BASE_URL = 'http://127.0.0.1:2200';
+const API_BASE_URL = '';
 // Assumed range of the model's output (adjust if your target uses a different scale).
 const SCORE_MIN = 0;
 const SCORE_MAX = 10;
@@ -48,7 +48,7 @@ const resultCard = $('#resultCard');
 const formAlert = $('#formAlert');
 
 // ---------- Init ----------
-$('#apiUrlLabel').textContent = API_BASE_URL;
+$('#apiUrlLabel').textContent = API_BASE_URL  || location.origin;
 $('#countryList').innerHTML = COUNTRIES.map(c => `<option value="${c}">`).join('');
 checkApi();
 

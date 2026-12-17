@@ -1,3 +1,4 @@
+import os
 import joblib
 import pandas as pd
 from fastapi import FastAPI
@@ -5,7 +6,7 @@ from pydantic import BaseModel, Field
 from typing import Literal
 from fastapi.middleware.cors import CORSMiddleware
 
-model = joblib.load('mental_health_model.pkl')
+model = joblib.load(os.path.join(os.path.dirname(__file__), '..', 'mental_health_model.pkl'))
 
 app = FastAPI()
 
